@@ -1,9 +1,9 @@
 cask "aximar" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.15.2"
-  sha256 arm:   "87d6ba820b3f35e1b286c9d33b2aa93293de6d14d251c5117b09798a25051daa",
-         intel: "246a28471729c145723d6fcb4293d6f76ca1a31c2c523f1141394c22782a6b55"
+  version "0.16.0"
+  sha256 arm:   "216cb1eb1ed5f71f56ce5826d4f81ab075e34cb1c53a7c3a922031edfbafc317",
+         intel: "386ea270ffef14f35b760f8c1b86523b581d614daf84ff2c201c1087dcb7e4f8"
 
   url "https://github.com/cmsd2/aximar/releases/download/v#{version}/Aximar_#{version}_#{arch}.dmg"
   name "Aximar"
