@@ -5,23 +5,23 @@ class AximarTools < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cmsd2/aximar/releases/download/tools-v0.6.2/aximar-tools-aarch64-apple-darwin.tar.gz"
-      sha256 "2b53cd226662a21bd31e87bc7c551f1e67e4b3cd438353d88fcdc73150614e6d"
+      url "https://github.com/cmsd2/aximar/releases/download/tools-v0.8.0/aximar-tools-aarch64-apple-darwin.tar.gz"
+      sha256 "aa8109fe3bb2fd4e7f3b04ff116a47ae08984667cbc38effb3123f4fcdb7f762"
     end
     on_intel do
-      url "https://github.com/cmsd2/aximar/releases/download/tools-v0.6.2/aximar-tools-x86_64-apple-darwin.tar.gz"
-      sha256 "42db289e978486828565ffc20b28f5013583399999ecdfd07ceec1922ac18f00"
+      url "https://github.com/cmsd2/aximar/releases/download/tools-v0.8.0/aximar-tools-x86_64-apple-darwin.tar.gz"
+      sha256 "c3d98c7a3640a0a6540f583f68569aafaa135455b22f25a04aea9ee085c77d00"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cmsd2/aximar/releases/download/tools-v0.6.2/aximar-tools-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "93acbf2e2801fe6d922f98292af0d76c012452e2622c2c93b75516069827ac86"
+      url "https://github.com/cmsd2/aximar/releases/download/tools-v0.8.0/aximar-tools-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0c1f9ea1ca2eea6ac82325538cf9eaef208184b0e212792bfa60830f6e440fa7"
     end
     on_intel do
-      url "https://github.com/cmsd2/aximar/releases/download/tools-v0.6.2/aximar-tools-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a903e707a71b90d224430ff5e48a86c238bc28b538fc2d52d28e5f16d58f68d2"
+      url "https://github.com/cmsd2/aximar/releases/download/tools-v0.8.0/aximar-tools-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "84a6230469e4dbcbff7ea9352f59e4e1117aad6c6cb9c0b0ec4a1a10cd62563f"
     end
   end
 
